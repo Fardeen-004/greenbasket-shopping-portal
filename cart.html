@@ -35,8 +35,15 @@
         <tbody id="cart-items-body"></tbody>
       </table>
       <div class="summary-box">
-        <p>Cart Total: <strong>Rs. <span id="cart-subtotal">0</span></strong></p>
-      </div>
+  <p>Subtotal: <strong>Rs. <span id="cart-subtotal">0</span></strong></p>
+  <p id="discount-row" class="hidden">
+    Discount (10% on Rs. 500+):
+    <strong>- Rs. <span id="cart-discount">0</span></strong>
+  </p>
+  <p id="payable-row" class="hidden" style="font-size: 1.3rem; color: #1b5e20;">
+    Final Payable: <strong>Rs. <span id="cart-final">0</span></strong>
+  </p>
+</div>
       <br>
       <a href="products.html" class="btn">Continue Shopping</a>
       <button class="btn-danger" onclick="clearCart()">Clear Cart</button>
