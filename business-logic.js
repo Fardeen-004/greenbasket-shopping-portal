@@ -12,6 +12,19 @@ function calculateCartTotal(amounts) {
   return amounts.reduce((sum, amount) => sum + amount, 0);
 }
 
+function calculateDiscount(subtotal) {
+  return subtotal >= 500 ? subtotal * 0.10 : 0;
+}
+
+function calculateFinalPayable(subtotal) {
+  return subtotal - calculateDiscount(subtotal);
+}
+
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { calculateProductAmount, calculateCartTotal };
+  module.exports = {
+    calculateProductAmount,
+    calculateCartTotal,
+    calculateDiscount,
+    calculateFinalPayable
+  };
 }
