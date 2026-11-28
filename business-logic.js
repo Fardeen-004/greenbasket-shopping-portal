@@ -13,7 +13,7 @@ function calculateCartTotal(amounts) {
 }
 
 function calculateDiscount(subtotal) {
-  return subtotal >= 500 ? subtotal * 0.20 : 0;
+  return subtotal >= 500 ? subtotal * 0.10 : 0;
 }
 
 function calculateFinalPayable(subtotal) {
