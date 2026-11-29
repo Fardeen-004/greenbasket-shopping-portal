@@ -3,8 +3,8 @@
 Static online grocery portal built with HTML, CSS, and Vanilla JavaScript, automated with GitHub Actions and GitHub Pages.
 
 ## Live Links
-- **GitHub Repository:** https://github.com
-- **Live Website (GitHub Pages):** https://github.io
+- **GitHub Repository:** https://github.com/Fardeen-004/greenbasket-shopping-portal.git
+- **Live Website (GitHub Pages):** https://fardeen-004.github.io/greenbasket-shopping-portal/
 
 ## Features
 - **Product Catalogue:** Browse fresh grocery items with custom quantity selection.
